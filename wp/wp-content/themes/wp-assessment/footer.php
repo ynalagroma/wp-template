@@ -1,7 +1,4 @@
-<?php
-import_part('footer');
-wp_footer();
-?>
-<script src="<?= URL_APP_JS ?>" async></script>
+  <script src="<?= resolve_uri('/assets/js/app.js'); ?>"></script>
+  <?php wp_footer(); ?>
 </body>
 </html>
